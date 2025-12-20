@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package>
+    <DisplayName>QtCDB2 Application</DisplayName>
+    <Description>QtCDB2 Data Acquisition and Histogram Analysis Application
+
+Features:
+- 1D and 2D histogram visualization
+- Real-time data acquisition
+- Energy calibration (511 keV and 1274.537 keV peaks)
+- Baseline correction
+- Peak detection and analysis
+</Description>
+    <Version>1.0.0</Version>
+    <ReleaseDate>2025-01-15</ReleaseDate>
+    <Default>true</Default>
+    <Script>installscript.qs</Script>
+    <ForcedInstallation>false</ForcedInstallation>
+    <RequiresAdminRights>false</RequiresAdminRights>
+</Package>
+

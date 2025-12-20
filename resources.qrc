@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/res">
+        <file>pict/UJFI.png</file>
+        <file>pict/CDB48.png</file>
+        <file>pict/trapezoid.png</file>
+        <file>pict/QtCDB2logo.png</file>
+        <file>pict/Play16.png</file>
+        <file>pict/CDB.png</file>
+        <file>pict/new.png</file>
+        <file>pict/media-stop-32.png</file>
+        <file>pict/media-play-32.png</file>
+    </qresource>
+</RCC>
